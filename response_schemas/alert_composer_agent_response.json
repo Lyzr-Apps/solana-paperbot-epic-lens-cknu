@@ -1,0 +1,26 @@
+{
+  "agent_name": "Alert Composer Agent",
+  "agent_id": "699b4c84458d38ce831d29f8",
+  "description": "Drafts concise, actionable alert messages for trade executions, stop-loss/take-profit triggers, API degradation, and liquidity warnings with rate-limiting (max 1 per type per 60s), then sends via Telegram/Discord webhook",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alert_type": "string",
+    "severity": "string",
+    "telegram_message": "string",
+    "discord_message": "string",
+    "summary": "string",
+    "data_points": "string",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "alert_type": "sample string",
+    "severity": "sample string",
+    "telegram_message": "sample string",
+    "discord_message": "sample string",
+    "summary": "sample string",
+    "data_points": "sample string",
+    "timestamp": "sample string"
+  }
+}

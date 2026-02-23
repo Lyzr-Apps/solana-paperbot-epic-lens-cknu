@@ -1,0 +1,28 @@
+{
+  "agent_name": "Trade Analysis Agent",
+  "agent_id": "699b4c8367cd897226785e22",
+  "description": "Analyzes individual paper trades or skipped opportunities from the database, explaining the arbitrage logic, why it passed/failed conservative filters, quote comparison (Quote #1 vs Quote #2), expected vs actual fill breakdown, and cost analysis in natural language",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trade_summary": "string",
+    "arbitrage_path": "string",
+    "quote_comparison": "string",
+    "filter_analysis": "string",
+    "fill_breakdown": "string",
+    "cost_analysis": "string",
+    "assessment": "string",
+    "confidence_level": "string"
+  },
+  "example_response": {
+    "trade_summary": "sample string",
+    "arbitrage_path": "sample string",
+    "quote_comparison": "sample string",
+    "filter_analysis": "sample string",
+    "fill_breakdown": "sample string",
+    "cost_analysis": "sample string",
+    "assessment": "sample string",
+    "confidence_level": "sample string"
+  }
+}
